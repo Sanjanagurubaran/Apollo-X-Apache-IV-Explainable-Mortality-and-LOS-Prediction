@@ -1,0 +1,22 @@
+# Models
+*.pkl
+
+# Dataset
+dataset/
+*.csv
+*.xlsx
+
+# Generated reports
+*.pdf
+chart.png
+patient_report.pdf
+
+# Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
